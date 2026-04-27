@@ -35,7 +35,7 @@ public class CuentaBancaria {
     //Metodos
 
     public String describir() {
-        return "Cuenta: " + numeroCuenta + " / Titular: " + titular + " / Saldo: $" + saldo;
+        return "Cuenta: " + numeroCuenta + " | Titular: " + titular + " | Saldo: $" + saldo;
     }
 
     public double calcularComision(){
